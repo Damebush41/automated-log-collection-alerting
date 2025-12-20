@@ -1,0 +1,75 @@
+Automated Log Collection & Alerting Report (Demo Mode)
+=====================================================
+
+Total failed logons analyzed: 12
+Failed logons per user:
+  - alice: 2
+  - bob: 6
+  - serviceacct: 3
+  - UNKNOWNUSER: 1
+
+Suspicious events found: 9
+
+---- Suspicious Event ----
+Time: 2025-12-20T11:30:41.522672
+User: bob
+Event ID: 4625
+Reasons:
+  - Multiple failed logons for user (6)
+
+---- Suspicious Event ----
+Time: 2025-12-20T11:31:41.522672
+User: bob
+Event ID: 4625
+Reasons:
+  - Multiple failed logons for user (6)
+
+---- Suspicious Event ----
+Time: 2025-12-20T11:32:41.522672
+User: bob
+Event ID: 4625
+Reasons:
+  - Multiple failed logons for user (6)
+
+---- Suspicious Event ----
+Time: 2025-12-20T11:33:41.522672
+User: bob
+Event ID: 4625
+Reasons:
+  - Multiple failed logons for user (6)
+
+---- Suspicious Event ----
+Time: 2025-12-20T11:34:41.522672
+User: bob
+Event ID: 4625
+Reasons:
+  - Multiple failed logons for user (6)
+
+---- Suspicious Event ----
+Time: 2025-12-20T11:35:41.522672
+User: bob
+Event ID: 4625
+Reasons:
+  - Multiple failed logons for user (6)
+
+---- Suspicious Event ----
+Time: 2025-12-20T02:45:41.522672
+User: serviceacct
+Event ID: 4625
+Reasons:
+  - Off-hours failed logon
+
+---- Suspicious Event ----
+Time: 2025-12-20T02:46:41.522672
+User: serviceacct
+Event ID: 4625
+Reasons:
+  - Off-hours failed logon
+
+---- Suspicious Event ----
+Time: 2025-12-20T02:47:41.522672
+User: serviceacct
+Event ID: 4625
+Reasons:
+  - Off-hours failed logon
+
